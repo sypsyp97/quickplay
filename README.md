@@ -33,4 +33,4 @@ Media Extensions in System Settings → General → Login Items & Extensions.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MITNC-1.0. See [LICENSE](LICENSE).
